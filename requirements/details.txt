@@ -1,0 +1,117 @@
+We are looking for experienced professionals to help us build an intelligent healthcare platform designed for the Ukrainian medical market.
+
+The goal is to develop an AI-powered clinical assistant that helps doctors manage patient records, organize medical information, generate clinical notes, and retrieve relevant information from previous patient visits.
+
+We plan to develop this project in three main phases, starting with the data foundation, followed by UX/UI design, and finally AI development and integration.
+
+PHASE 1 – HEALTHCARE DATASET BUILDING & DATA ENTRY SYSTEM
+
+The first step is to establish a reliable and well-organized healthcare database.
+
+We need professionals who can design the database structure, organize medical information, and build an efficient data entry and management system.
+
+Responsibilities:
+- Design a structured database for patient profiles and medical records.
+- Build a data entry interface for entering and managing healthcare information.
+- Organize patient histories, diagnoses, medications, prescriptions, and clinical notes.
+- Create standardized data structures for medical information.
+- Develop data validation and consistency checking mechanisms.
+- Organize historical medical records and patient visit information.
+- Support Ukrainian and English medical terminology.
+- Prepare structured datasets for future AI model integration.
+- Implement secure data storage, access permissions, and audit logging.
+- Support importing and exporting structured healthcare data.
+
+PHASE 2 – UX/UI DESIGN OF THE HEALTHCARE PLATFORM
+
+After establishing the database foundation, the second step is to design the complete user interface and user experience.
+
+We want to create a modern, professional, and easy-to-use healthcare platform specifically designed for doctors and medical professionals.
+
+Responsibilities:
+- Design a modern and intuitive healthcare dashboard.
+- Create patient profile and medical history interfaces.
+- Design patient visit management and appointment interfaces.
+- Create medical record viewing and editing interfaces.
+- Design clinical notes and SOAP documentation screens.
+- Develop an intuitive interface for medication and diagnosis management.
+- Create an interface for searching and navigating patient records.
+- Design AI assistant interaction and conversation interfaces.
+- Create responsive layouts for desktop and tablet devices.
+- Develop consistent design components and a reusable design system.
+- Prepare high-fidelity Figma designs and interactive prototypes.
+- Ensure the platform provides an efficient workflow for busy medical professionals.
+
+PHASE 3 – AI DEVELOPMENT & INTELLIGENT CLINICAL ASSISTANT
+
+The final step is to develop and integrate AI capabilities into the platform.
+
+We want to build an intelligent clinical assistant that can understand medical visit transcripts, generate draft clinical notes, and answer questions based on a patient's previous medical records.
+
+Responsibilities:
+- Develop an AI pipeline that converts medical visit transcripts into structured clinical notes.
+- Generate draft SOAP notes from doctor-patient conversations.
+- Build a Retrieval-Augmented Generation (RAG) system over patient medical records.
+- Allow doctors to ask questions about previous visits, diagnoses, and medications.
+- Retrieve relevant information from historical patient records.
+- Ensure every AI-generated answer includes references to its original medical record sources.
+- Integrate LLM models and embedding technologies.
+- Implement document processing, chunking, indexing, and semantic search.
+- Develop evaluation datasets with medical professionals to measure AI accuracy.
+- Implement safeguards to reduce hallucinations and incorrect medical information.
+- Integrate speech-to-text technologies where appropriate.
+- Connect AI services with the existing database and platform APIs.
+- Implement role-based access controls, audit logs, and secure data processing.
+- Ensure patient information is not exposed through unauthorized external services.
+
+REQUIRED TECHNICAL SKILLS:
+
+Database & Data Engineering:
+- Python, SQL, PostgreSQL
+- Database Design and Data Modeling
+- Data Entry Systems and Data Management
+- ETL Pipelines and Data Validation
+- Healthcare Data Standards (HL7, FHIR)
+
+UX/UI Design:
+- Figma
+- Healthcare Dashboard Design
+- Web Application Design
+- Responsive UI/UX
+- Interactive Prototyping
+- Design Systems
+
+AI & Backend Development:
+- Python, FastAPI
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- LangChain or LlamaIndex
+- Vector Databases (pgvector, Pinecone or Qdrant)
+- Embeddings and Semantic Search
+- OpenAI API, Anthropic or AWS Bedrock
+- Whisper, Deepgram or similar speech-to-text solutions
+- AI Evaluation and Testing
+
+Security & Infrastructure:
+- Docker
+- AWS or Azure
+- Authentication and Role-Based Access Control
+- Data Encryption
+- Audit Logging
+- Healthcare Data Privacy and Security
+
+PROJECT EXPECTATIONS:
+
+We are interested in building a long-term healthcare technology platform rather than a simple AI chatbot.
+
+The project will be developed step by step, and each phase should have clear deliverables before moving to the next stage.
+
+We are particularly interested in professionals who have previously worked on healthcare software, medical data management systems, AI-powered applications, or clinical workflow solutions.
+
+Experience with Ukrainian healthcare workflows, Ukrainian medical terminology, and applicable Ukrainian data protection requirements is highly desirable.
+
+Patient data security is a major priority. Initial development and testing should use synthetic or properly de-identified datasets. Access to real patient information will only be provided after the appropriate legal and security requirements have been satisfied.
+
+To apply, please describe your relevant experience, share examples of similar projects, and explain which development phase you can contribute to.
+
+We welcome individual specialists as well as small teams with complementary expertise.
